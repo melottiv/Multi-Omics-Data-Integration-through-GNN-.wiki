@@ -5,8 +5,8 @@ This project focuses on breast cancer molecular subtype classification using mul
 ## Getting started
 
 1. **HPC access:** Complete the [HPC onboarding](https://ailb-hpc.ing.unimore.it/coldfront/onboard).
-2. **Course enrollment:** Log in to [ColdFront](https://ailb-hpc.ing.unimore.it/coldfront/)(https://ailb-hpc.ing.unimore.it/coldfront/), go to Course Enrollment and select AI for Bioinformatics. This grants access to the Unix group `ai4bio2026`, the shared directory `/work/ai4bio2026` and the corresponding SLURM account.
-3. **Project guidelines:** Read the [Project Requirements](https://github.com/melottiv/Multi-Omics-Data-Integration-through-GNN-/wiki/_new#) and follow the instructions in the other Wiki pages.
+2. **Course enrollment:** Log in to [ColdFront](https://ailb-hpc.ing.unimore.it/coldfront/), go to Course Enrollment and select AI for Bioinformatics. This grants access to the Unix group `ai4bio2026`, the shared directory `/work/ai4bio2026` and the corresponding SLURM account.
+3. **Project guidelines:** Read the [Project Requirements](https://github.com/melottiv/Multi-Omics-Data-Integration-through-GNN-/wiki/Project-Requirements#) and follow the instructions in the other Wiki pages.
 
 ## Project resources
 
